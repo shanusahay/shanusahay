@@ -1,6 +1,6 @@
--  Hi, I’m @shanusahay
--  I’m interested in artificial intilligence 
--  I’m currently learning B.tech in computer science and engineering 
+Code. Learn. Build. Repeat.
+CSE Student | Aspiring Developer | Exploring the world of programming 
+Dreaming big, coding bigger!
 
 <!---
 shanusahay/shanusahay is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
